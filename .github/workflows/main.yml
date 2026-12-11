@@ -2,5 +2,5 @@ git init
 git add .
 git commit -m "Deploy Dybenko 3D game"
 git branch -M main
-git remote add origin https://github.com/ТВОЙ_НИК/НАЗВАНИЕ_РЕПОЗИТОРИЯ.git
+git remote add origin https://github.com/awesome-bunny/new-game.git
 git push -u origin main
