@@ -179,4 +179,4 @@ export const WEAPON_SPECS: Record<WeaponId, WeaponSpec> = {
   },
 };
 
-export const CHARACTER_PORTRAIT_URL = '/assets/aistudio/image_d3ca74a6.png';
+export const CHARACTER_PORTRAIT_URL = `${import.meta.env.BASE_URL}assets/aistudio/image_d3ca74a6.png`;
