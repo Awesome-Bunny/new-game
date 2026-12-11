@@ -1,0 +1,8 @@
+{
+  "name": "Ушанка Драйв 3D",
+  "description": "3D-шутер и вождение машин в открытом зимнем районе с персонажем в ушанке.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
